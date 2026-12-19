@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>贵州｜辐射与希望</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="guizhou.css"></head><body class="case guizhou"><header class="site-header"><a class="wordmark" href="index.html">← 返回首页</a><span>03 / GUIZHOU</span></header><main><section class="case-hero"><div class="case-number">03 — GUIZHOU / 布依族</div><h1>辐射与希望</h1><p class="case-subtitle">天眼之外的公共价值</p><div class="guizhou-intro"><p>“天眼”FAST 是一项面向宇宙的科研设施，也成为地方发展的新节点。科学不再只在实验室中发生：它吸引旅行者，带动经济，也让更多人走近布依族文化。</p><p>一项科学工程的价值，是否也可以由它为周围人带来的生活与文化机会来衡量？</p></div></section><section class="film-section" aria-labelledby="film-title"><div class="film-heading"><h2 id="film-title">黔南游记</h2><span class="film-meta">纪录片 · 14分16秒 · 英文字幕</span></div><video controls playsinline preload="none" poster="assets/guizhou/qiannan-poster.jpg" aria-label="黔南游记，英文字幕版纪录片"><source src="assets/guizhou/qiannan-share-00.mp4" type="video/mp4">当前浏览器不支持视频播放，请通过下方链接打开影片。</video><p>从村寨中的歌声与交谈出发，影片记录布依族文化的传承，也倾听女性关于劳作、教育与家庭的讲述。在这些生活经历中，“天眼”带来的旅游与发展机会，逐渐显现出具体的分量。</p><div class="film-fallback"><label for="part">分段连播　</label><select id="part" style="font:inherit;font-size:1rem;padding:.5rem 1rem;color:#17273a;background:white"><option value="0">第 1 段 · 00:00</option><option value="1">第 2 段 · 03:34</option><option value="2">第 3 段 · 07:08</option><option value="3">第 4 段 · 10:42</option></select>　<a id="direct" href="assets/guizhou/qiannan-share-00.mp4">单独打开本段</a></div>
+<script>
+const film = document.querySelector("video");
+const part = document.querySelector("#part");
+const direct = document.querySelector("#direct");
+function switchPart() {
+  direct.href = "assets/guizhou/qiannan-share-0" + part.value + ".mp4";
+  film.src = direct.href;
+  film.play().catch(()=>film.controls=true);
+}
+part.onchange = switchPart;
+film.onended = () => {
+  if (part.selectedIndex < 3) {
+    part.selectedIndex++;
+    switchPart();
+  }
+};
+</script></section><nav class="guizhou-return" aria-label="地区导航"><a class="back" href="index.html#routes">返回研究目录</a></nav></main></body></html>
