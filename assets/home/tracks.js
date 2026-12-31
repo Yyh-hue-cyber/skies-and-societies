@@ -48,7 +48,7 @@ function advance(now){
 function pause(value){
   paused=value;
   button.classList.toggle('paused',value);
-  button.setAttribute('aria-label',value?'继续滚动':'暂停滚动');
+  button.setAttribute('aria-label',value?'Resume scrolling':'Pause scrolling');
   sync();
 }
 button.hidden=false;
