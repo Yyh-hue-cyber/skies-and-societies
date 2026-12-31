@@ -1,0 +1,32 @@
+html[lang=en] body{font-family:Georgia,'Times New Roman',serif;overflow-wrap:break-word}
+body h1,body h2,body h3,.lj h1,.lj h2,.hero-text h1,.portrait h1,.case h1,.research h1,.classroom h1,.dh h1{letter-spacing:-.035em;line-height:1.1;text-wrap:balance}
+main p,.lj p,.preface-text,.intro p,.bio p,.research .prose,.hn-prose p,.dh .prose p,.research figcaption p{line-height:1.72}
+main p{hyphens:auto}
+body .site-header,body footer,body .back,body .case-number{font-size:.875rem;line-height:1.5;letter-spacing:.04em}
+body .site-header,footer,nav:not(.chapter-nav){flex-wrap:wrap;gap:1rem}
+.skybar nav{gap:clamp(12px,2.6vw,46px)}
+.skybar .brand{letter-spacing:.02em}
+.hero-text h1{font-size:clamp(4rem,8.5vw,9.5rem);line-height:.97}
+.hero-text p{max-width:28em;text-wrap:balance}
+#routes a{grid-template-columns:9% 15% 24% 1fr auto;gap:1.8%}
+#routes h3{font-size:clamp(1.25rem,2vw,2rem)}
+#routes span,.enter{letter-spacing:.025em}
+.lj h1,.research h1,.classroom h1{font-size:clamp(3rem,6vw,6rem)}
+.lj .opening div,.research .hero-copy,.hn-cover>div,.portrait>div,.intro>div{min-width:0}
+.film-fallback select{max-width:100%}
+.film-fallback a{display:inline-block}
+@media(max-width:900px){
+#routes a{grid-template-columns:12% 19% 25% 1fr}
+}
+@media(max-width:680px){
+.skybar nav{gap:12px;font-size:.875rem}
+.skybar nav a:last-child{padding:8px}
+.hero-text h1{font-size:clamp(3.5rem,15vw,5.5rem)}
+.hero-text p:first-child{font-size:1rem}
+.hero-text .enter{padding:12px 18px}
+#routes a{grid-template-columns:18% 1fr;gap:5px 5%}
+#routes h2{gap:10px;font-size:1.6rem}
+.lj .opening h1,.case h1,.classroom .hn-cover h1,.dh .cover h1,.research h1{font-size:clamp(2.6rem,10vw,4.4rem)}
+.lj dialog button{padding:10px}
+.home .portrait img{margin-bottom:18px}
+}

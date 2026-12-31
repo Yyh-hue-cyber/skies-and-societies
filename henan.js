@@ -17,7 +17,7 @@ for (const gallery of document.querySelectorAll('.hn-gallery')) {
   const summary = details.querySelector('summary');
   const original = summary.textContent;
   details.addEventListener('toggle', () => {
-    summary.textContent = details.open ? '收起照片' : original;
+    summary.textContent = details.open ? 'Show fewer photos' : original;
   });
   const photos = [...gallery.querySelectorAll('a')];
   photos.forEach((link, i) => link.addEventListener('click', event => {
