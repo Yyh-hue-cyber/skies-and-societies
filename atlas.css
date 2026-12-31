@@ -1,0 +1,62 @@
+.home{--paper:#faf9f4;--ink:#102f35;--rust:#27625d;--mint:#aee5ce;--edge:max(6vw,(100% - 1350px)/2)}
+.skybar,.brand,.switcher,.intro,.portrait,.diptych{display:flex;align-items:center}
+.skybar{justify-content:space-between;margin:0 var(--edge);padding:23px 0;border-bottom:1px solid #ffffff50;font:1rem Arial,sans-serif;color:white}
+.brand{gap:12px;font-weight:600;letter-spacing:.08em}
+.brand svg{width:46px}
+.skybar nav{align-items:center}
+.skybar nav a:last-child{border:1px solid #ffffff90;border-radius:40px;padding:11px 22px}
+.vista{position:relative;isolation:isolate;background:#193b40;color:white;min-height:clamp(650px,60vw,95svh);display:flex;flex-direction:column}
+.mainshot,.vista:after{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:65% 55%;z-index:-2}
+.vista:after{content:"";z-index:-1;background:linear-gradient(180deg,#06172270,transparent 30%,transparent 76%,#071d2345),linear-gradient(90deg,#071e29b8,transparent 72%)}
+.hero-text{margin:auto var(--edge);padding:5vw 0 8vw}
+.hero-text p:first-child{font:clamp(.9rem,1.3vw,1.3rem) Georgia,serif;letter-spacing:.04em;font-style:italic}
+.hero-text h1,.portrait h1{font-weight:500;font-size:clamp(4rem,7.45vw,9rem);line-height:1.12;letter-spacing:-.045em;margin:22px 0}
+.hero-text p,.intro p,.bio p{font-size:clamp(1.0625rem,1.3vw,1.35rem);line-height:1.95}
+.enter{display:inline-block;background:var(--mint);color:var(--ink);padding:13px 34px;border-radius:48px;margin-top:1em;font:1rem/1.5 Arial,sans-serif;letter-spacing:.09em}
+.enter:hover{background:white;box-shadow:0 0 0 1px #71928a}
+.switcher{position:absolute;bottom:4%;right:var(--edge);gap:12px}
+.switcher button{border:none;padding:0;cursor:pointer;background:none}
+.switcher img{width:clamp(80px,8vw,148px);aspect-ratio:1.42;object-fit:cover;display:block}
+.switcher button:is(:hover,[aria-pressed=true]){outline:2px solid white;outline-offset:3px}
+.intro,.portrait{gap:8%;margin:0 var(--edge);padding:8vw 0}
+.folio{flex:none;width:49%;padding-bottom:7%;position:relative}
+.folio img{display:block;width:76%;aspect-ratio:1.08;object-fit:cover}
+.folio img+img{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:.9;object-position:44%;border:8px solid var(--paper)}
+.intro h2,.bio article h2{font-size:clamp(1.7rem,2.6vw,3.4rem);line-height:1.45;font-weight:500;letter-spacing:-.04em;margin:22px 0}
+.intro a,.bio p a{display:inline-block;color:var(--rust);border-bottom:1px solid;padding-bottom:4px}
+#routes{padding:5vw var(--edge);background:#102f35;color:#fff;width:auto;margin:0;--line:#ffffff38;--rust:var(--mint)}
+#routes h2{margin-top:0}
+#routes p{color:#dedfd8}
+#routes a svg{color:var(--mint)!important}
+#routes span{border-color:var(--mint)}
+#routes a:is(:hover,:focus-visible){background:#ffffff10}
+.preface{padding-block:8vw}
+.bio .skybar{margin:0;padding-inline:var(--edge);background:var(--ink)}
+.portrait{padding:6vw 0}
+.portrait img{width:48%;aspect-ratio:1;object-fit:cover;object-position:80%}
+.portrait h1{font-size:clamp(2.6rem,4.7vw,6rem)}
+.bio article{width:min(88%,720px);margin:0 auto 6vw}
+.diptych{gap:1vw;margin:0 var(--edge) 6vw}
+.diptych img{width:49.4%;aspect-ratio:1.45;object-fit:cover}
+@media(max-width:780px){
+.skybar{font-size:.875rem;padding:16px 0}
+.skybar nav{gap:16px}
+.brand{font-size:0;gap:0}
+.brand svg{width:35px}
+.skybar nav a:last-child{padding:8px 11px}
+.vista{min-height:clamp(620px,85svh,790px)}
+.mainshot{object-position:83% center}
+.mainshot[data-frame="1"]{object-position:38% center}
+.vista:after{background:linear-gradient(180deg,#0a202b8a,transparent 30%,#061823b0 82%,#071e29a3)}
+.hero-text{margin:auto 6vw 0;padding:5vw 0 112px}
+.hero-text h1{font-size:clamp(3rem,13vw,5rem);margin:14px 0}
+.hero-text p{font-size:1rem;line-height:1.65}
+.switcher{left:6vw;right:auto;bottom:22px}
+.switcher img{width:18vw;max-width:96px}
+.intro,.portrait{display:block;padding:54px 0}
+.folio,.portrait img{width:100%;margin-bottom:32px}
+.folio{padding-bottom:16%}
+#routes{padding-block:48px}
+.preface{padding-block:54px}
+.bio article,.diptych{margin-bottom:48px}
+}
